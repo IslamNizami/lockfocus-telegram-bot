@@ -1,0 +1,252 @@
+[
+  {
+    "questionText": "Why is the String class immutable in Java?",
+    "options": ["Security, String Pool caching, and Thread-safety", "To consume less heap memory exclusively", "To optimize Garbage Collection cycles", "To simplify compiler syntax rules"],
+    "correctOptionIndex": 0
+  },
+  {
+    "questionText": "What is the worst-case time complexity of Binary Search?",
+    "options": ["O(n)", "O(n log n)", "O(log n)", "O(1)"],
+    "correctOptionIndex": 2
+  },
+  {
+    "questionText": "Which method must be overridden alongside equals() in Java?",
+    "options": ["toString()", "hashCode()", "compareTo()", "clone()"],
+    "correctOptionIndex": 1
+  },
+  {
+    "questionText": "What is the default scope of a Spring Bean?",
+    "options": ["Prototype", "Singleton", "Request", "Session"],
+    "correctOptionIndex": 1
+  },
+  {
+    "questionText": "Which HTTP method is considered idempotent?",
+    "options": ["POST", "PUT", "PATCH", "CONNECT"],
+    "correctOptionIndex": 1
+  },
+  {
+    "questionText": "What is the average time complexity of insertion in a HashMap?",
+    "options": ["O(1)", "O(n)", "O(log n)", "O(n log n)"],
+    "correctOptionIndex": 0
+  },
+  {
+    "questionText": "Which PostgreSQL isolation level prevents Phantom Reads?",
+    "options": ["Read Uncommitted", "Read Committed", "Repeatable Read", "Serializable"],
+    "correctOptionIndex": 3
+  },
+  {
+    "questionText": "What is the purpose of the 'volatile' keyword in Java?",
+    "options": ["Guarantees atomicity of compound operations", "Ensures visibility of variable changes across threads", "Prevents garbage collection of the reference", "Forces object serialization"],
+    "correctOptionIndex": 1
+  },
+  {
+    "questionText": "Which data structure is typically used for Breadth-First Search (BFS)?",
+    "options": ["Stack", "Queue", "PriorityQueue", "Binary Tree"],
+    "correctOptionIndex": 1
+  },
+  {
+    "questionText": "What does the ACID 'C' stand for in database transactions?",
+    "options": ["Concurrency", "Consistency", "Compatibility", "Completeness"],
+    "correctOptionIndex": 1
+  },
+  {
+    "questionText": "In Spring Boot, which annotation is a combination of @Controller and @ResponseBody?",
+    "options": ["@RestController", "@Service", "@Repository", "@WebEndpoint"],
+    "correctOptionIndex": 0
+  },
+  {
+    "questionText": "What is the worst-case time complexity of QuickSort?",
+    "options": ["O(n log n)", "O(n)", "O(n^2)", "O(log n)"],
+    "correctOptionIndex": 2
+  },
+  {
+    "questionText": "Which garbage collector was introduced as default in Java 9?",
+    "options": ["Serial GC", "Parallel GC", "G1 GC", "ZGC"],
+    "correctOptionIndex": 2
+  },
+  {
+    "questionText": "What is the size of a 'long' primitive data type in Java?",
+    "options": ["32 bits", "64 bits", "128 bits", "16 bits"],
+    "correctOptionIndex": 1
+  },
+  {
+    "questionText": "What does Docker use to isolate processes at the kernel level in Linux?",
+    "options": ["Hypervisor", "Namespaces and cgroups", "VirtualBox runtime", "Chroot exclusively"],
+    "correctOptionIndex": 1
+  },
+  {
+    "questionText": "In relational databases, what does a B-Tree index optimize?",
+    "options": ["Range queries and exact match searches", "Full-text fuzzy searches only", "Unordered linear scans", "Memory-only volatile caching"],
+    "correctOptionIndex": 0
+  },
+  {
+    "questionText": "Which Java interface represents a task that can return a result and throw an exception?",
+    "options": ["Runnable", "Callable", "Consumer", "Supplier"],
+    "correctOptionIndex": 1
+  },
+  {
+    "questionText": "What is the main purpose of Redis in web architectures?",
+    "options": ["Relational data integrity", "In-memory caching and message brokering", "Static asset hosting", "Long-term cold storage"],
+    "correctOptionIndex": 1
+  },
+  {
+    "questionText": "Which Spring annotation is used to inject dependencies automatically?",
+    "options": ["@Autowired", "@Injectable", "@Component", "@ResourceRef"],
+    "correctOptionIndex": 0
+  },
+  {
+    "questionText": "What is the primary characteristic of a complete binary tree?",
+    "options": ["All leaf nodes are at the exact same depth", "All levels except possibly the last are completely filled", "Every node has exactly two children", "Nodes are sorted in ascending order"],
+    "correctOptionIndex": 1
+  },
+  {
+    "questionText": "What does HTTP status code 403 signify?",
+    "options": ["Resource Not Found", "Unauthorized / Unauthenticated", "Forbidden / Access Denied", "Bad Request Syntax"],
+    "correctOptionIndex": 2
+  },
+  {
+    "questionText": "Which collection in Java preserves insertion order?",
+    "options": ["HashSet", "TreeSet", "LinkedHashSet", "PriorityQueue"],
+    "correctOptionIndex": 2
+  },
+  {
+    "questionText": "What is the space complexity of an in-place sorting algorithm?",
+    "options": ["O(1)", "O(n)", "O(log n)", "O(n^2)"],
+    "correctOptionIndex": 0
+  },
+  {
+    "questionText": "What does '@Transactional' in Spring do by default when a RuntimeException occurs?",
+    "options": ["Commits the transaction", "Rolls back the transaction", "Retries 3 times", "Ignores the exception"],
+    "correctOptionIndex": 1
+  },
+  {
+    "questionText": "In Java memory management, where are local primitive variables stored?",
+    "options": ["Heap Memory", "Stack Memory", "Metaspace", "String Constant Pool"],
+    "correctOptionIndex": 1
+  },
+  {
+    "questionText": "What is the time complexity of searching an element in a balanced Binary Search Tree (AVL/Red-Black)?",
+    "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+    "correctOptionIndex": 1
+  },
+  {
+    "questionText": "Which HTTP status code corresponds to '204'?",
+    "options": ["OK", "Created", "Accepted", "No Content"],
+    "correctOptionIndex": 3
+  },
+  {
+    "questionText": "What is the fundamental benefit of connection pooling (e.g., HikariCP)?",
+    "options": ["Encrypts database traffic", "Reuses existing connections to avoid TCP overhead", "Automatically normalizes schema tables", "Caches query result sets indefinitely"],
+    "correctOptionIndex": 1
+  },
+  {
+    "questionText": "In Java concurrency, what does CountDownLatch do?",
+    "options": ["Allows threads to wait until a set of operations completes", "Synchronizes read-write locks exclusively", "Creates a fixed thread pool executor", "Executes periodic background tasks"],
+    "correctOptionIndex": 0
+  },
+  {
+    "questionText": "What is the primary difference between ArrayList and LinkedList in Java when accessing elements by index?",
+    "options": ["ArrayList is O(1), LinkedList is O(n)", "ArrayList is O(n), LinkedList is O(1)", "Both are O(1)", "Both are O(log n)"],
+    "correctOptionIndex": 0
+  },
+  {
+    "questionText": "Which SQL statement is used to remove all rows from a table without logging individual row deletions?",
+    "options": ["DELETE", "DROP", "TRUNCATE", "REMOVE"],
+    "correctOptionIndex": 2
+  },
+  {
+    "questionText": "What does the '@Mock' annotation in Mockito accomplish?",
+    "options": ["Creates a real instance with partial mocks", "Creates a dummy implementation of a class or interface", "Injects beans into the Spring context", "Spies on live operating system threads"],
+    "correctOptionIndex": 1
+  },
+  {
+    "questionText": "Which data structure follows the Last-In-First-Out (LIFO) principle?",
+    "options": ["Queue", "Stack", "Heap", "Deque"],
+    "correctOptionIndex": 1
+  },
+  {
+    "questionText": "What happens if you invoke Thread.start() twice on the same thread object?",
+    "options": ["The thread restarts cleanly", "IllegalThreadStateException is thrown", "The method call is ignored silently", "A deadlock is created instantly"],
+    "correctOptionIndex": 1
+  },
+  {
+    "questionText": "What is the primary function of a reverse proxy like Nginx?",
+    "options": ["Direct database indexing", "Forwarding client requests to backend servers and load balancing", "Compiling backend Java bytecode", "Executing browser client-side JavaScript"],
+    "correctOptionIndex": 1
+  },
+  {
+    "questionText": "In Java streams, which operation is considered a terminal operation?",
+    "options": ["map()", "filter()", "collect()", "distinct()"],
+    "correctOptionIndex": 2
+  },
+  {
+    "questionText": "What is the worst-case space complexity of a recursive algorithm with depth 'd'?",
+    "options": ["O(1)", "O(d)", "O(2^d)", "O(log d)"],
+    "correctOptionIndex": 1
+  },
+  {
+    "questionText": "Which design pattern ensures a class has only one instance and provides a global access point?",
+    "options": ["Factory Pattern", "Singleton Pattern", "Observer Pattern", "Adapter Pattern"],
+    "correctOptionIndex": 1
+  },
+  {
+    "questionText": "What is a Foreign Key constraint in relational databases?",
+    "options": ["Enforces unique values within a single column", "Enforces referential integrity between two tables", "Prevents null values across all columns", "Automatically clusters table indexes"],
+    "correctOptionIndex": 1
+  },
+  {
+    "questionText": "In Java, what does the 'finally' block guarantee?",
+    "options": ["Execution only when an exception occurs", "Execution regardless of whether an exception is thrown", "Suppression of unhandled checked exceptions", "Immediate termination of the JVM"],
+    "correctOptionIndex": 1
+  },
+  {
+    "questionText": "What is the average time complexity of finding the minimum element in a Min-Heap?",
+    "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+    "correctOptionIndex": 0
+  },
+  {
+    "questionText": "Which Spring module provides object-relational mapping abstraction?",
+    "options": ["Spring Security", "Spring Data JPA", "Spring WebFlux", "Spring Actuator"],
+    "correctOptionIndex": 1
+  },
+  {
+    "questionText": "What does JWT stand for in web security?",
+    "options": ["Java Web Token", "JSON Web Token", "Joint Worker Transfer", "JPA Web Transaction"],
+    "correctOptionIndex": 1
+  },
+  {
+    "questionText": "Which data structure is optimal for implementing an LRU (Least Recently Used) cache?",
+    "options": ["HashMap + Doubly Linked List", "Array + Stack", "Binary Search Tree + Queue", "Single Linked List only"],
+    "correctOptionIndex": 0
+  },
+  {
+    "questionText": "In REST API design, which HTTP status code is returned upon successful resource creation?",
+    "options": ["200 OK", "201 Created", "202 Accepted", "204 No Content"],
+    "correctOptionIndex": 1
+  },
+  {
+    "questionText": "What is the main drawback of polling vs WebSockets for real-time updates?",
+    "options": ["Higher network overhead and latency", "Inability to send JSON payloads", "Lack of HTTPS support", "Requires client-side browser extensions"],
+    "correctOptionIndex": 0
+  },
+  {
+    "questionText": "In Java, what is the default capacity of a newly instantiated ArrayList?",
+    "options": ["0 (lazily allocated to 10 on first add)", "16", "32", "8"],
+    "correctOptionIndex": 0
+  },
+  {
+    "questionText": "What does CORS stand for in web development?",
+    "options": ["Cross-Origin Resource Sharing", "Central Object Relay System", "Compiled Output Runtime Security", "Client Origin Request Standard"],
+    "correctOptionIndex": 0
+  },
+  {
+    "questionText": "Which graph algorithm is used to find the shortest path in a weighted graph without negative edges?",
+    "options": ["Kruskal's Algorithm", "Dijkstra's Algorithm", "Floyd-Warshall Algorithm", "Prim's Algorithm"],
+    "correctOptionIndex": 1
+  },
+  {
+    "questionText": "What does the 'transient' keyword indicate when applied to a field in Java?",
+    "options": ["The field is thread-safe", "The field should not be serialized", "The field is immutable", "The field is stored in Metaspace"],
+    "correctOptionIndex": 1
+  }
+]
