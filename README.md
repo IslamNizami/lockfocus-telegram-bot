@@ -1,6 +1,6 @@
 # LockFocusBot 🧠🔒
 
-A powerful productivity and anti-distraction Telegram Bot built with **Spring Boot** and **Java**.
+A powerful productivity and anti-distraction Telegram Bot built with **Spring Boot** and **Java**. 
 
 Unlike typical Pomodoro timers, LockFocusBot enforces discipline: if you fail to respond to random check-ins during your focus session, it **blocks distracting websites directly at the OS level** (by modifying the Windows `hosts` file). To regain access, you must answer a randomly generated quiz question correctly.
 
@@ -8,9 +8,9 @@ Unlike typical Pomodoro timers, LockFocusBot enforces discipline: if you fail to
 
 * **Custom Focus Sessions:** Start a focus mode for a specific duration (e.g., `/focus 45`).
 * **Random Check-ins:** The bot sends unpredictable "Are you working?" prompts during your session to ensure you haven't left your desk.
-* **Strict Penalty System (Strikes):**
-    * Miss 1 check-in = Warning.
-    * Miss 2 check-ins = Websites (Instagram, YouTube, etc.) are instantly blocked.
+* **Strict Penalty System (Strikes):** 
+  * Miss 1 check-in = Warning.
+  * Miss 2 check-ins = Websites (Instagram, YouTube, etc.) are instantly blocked.
 * **OS-Level Blocking:** Modifies the system `hosts` file to block domains routing them to `127.0.0.1`.
 * **Knowledge-Based Unlocking:** Once blocked, you must type `/unlock` and correctly answer a multiple-choice question to regain access. Wrong answers result in a 5-minute cooldown.
 
@@ -36,4 +36,4 @@ To run this project locally, you need:
 1. **Clone the repository:**
    ```bash
    git clone [https://github.com/IslamNizami/focuslock-telegram-bot.git](https://github.com/IslamNizami/focuslock-telegram-bot.git)
-   cd LockFocusBot
+   cd focuslock-telegram-bot
