@@ -37,3 +37,31 @@ To run this project locally, you need:
    ```bash
    git clone [https://github.com/IslamNizami/focuslock-telegram-bot.git](https://github.com/IslamNizami/focuslock-telegram-bot.git)
    cd focuslock-telegram-bot
+
+   Database Setup:
+Create a PostgreSQL database named focus_db:
+
+SQL
+CREATE DATABASE focus_db;
+Configure Properties:
+Create a file named application.properties in the src/main/resources/ directory and add the following details:
+
+Properties
+spring.application.name=LockFocusBot
+server.port=8081
+
+spring.datasource.url=jdbc:postgresql://localhost:5432/focus_db
+spring.datasource.username=YOUR_DB_USERNAME
+spring.datasource.password=YOUR_DB_PASSWORD
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=false
+
+bot.token=YOUR_TELEGRAM_BOT_TOKEN
+bot.username=YOUR_BOT_USERNAME
+
+focus.blocked-domains=instagram.com,[www.instagram.com](https://www.instagram.com),tiktok.com,[www.tiktok.com](https://www.tiktok.com),youtube.com,[www.youtube.com](https://www.youtube.com)
+Run the Application:
+Important: You must run your IDE or Command Line as an Administrator for the bot to successfully block websites.
+
